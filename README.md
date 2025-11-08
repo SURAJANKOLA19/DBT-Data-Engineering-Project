@@ -2,10 +2,6 @@
 
 End-to-end **data engineering & analytics pipeline** built with **AWS S3**, **Snowflake**, and **dbt** — transforming raw streaming data into actionable insights.
 
-🔗 [Read the full article on Medium](https://medium.com/@codegnerdev/building-an-end-to-end-data-pipeline-with-dbt-snowflake-aws-the-netflix-data-analysis-project-bc26c1825e52)
-
----
-
 ## 🚀 Overview
 
 This project demonstrates how to design and build a **modern data pipeline** using cloud and analytics tools.  
